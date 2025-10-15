@@ -11,7 +11,7 @@ void SystemClock_Config(void);
 static void MX_GPIO_Init(void);
 static void MX_TIM2_Init(void);
 TIM_HandleTypeDef htim2;
-
+//
 /* USER CODE BEGIN PV */
 const int MAX_LED = 4;
 int index_led = 0;
