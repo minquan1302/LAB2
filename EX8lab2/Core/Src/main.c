@@ -19,7 +19,7 @@ int led_buffer[4] = {1, 5, 0, 8}; // Giờ 15:08 ban đầu
 
 int hour = 15, minute = 8, second = 50;
 int dot_state = 0;
-
+//
 // ====== SOFTWARE TIMER ======
 int timer0_counter = 0;
 int timer0_flag = 0;
